@@ -93,4 +93,4 @@ Tucker and Franklin are the interesting cases: both ran faster than 23 mph, yet 
 
 ## Code
 
-The attached notebook rebuilds every number and figure in about two minutes.
+The attached notebook rebuilds every result and figure above in about two minutes, except the earlier drill screen, whose code is in the project repository.
