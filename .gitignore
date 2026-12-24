@@ -1,0 +1,7 @@
+__pycache__/
+*.csv
+*.parquet
+data/
+out/
+/run.py
+.ipynb_checkpoints/
