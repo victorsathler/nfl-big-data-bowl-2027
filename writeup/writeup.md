@@ -22,13 +22,15 @@ We split receivers into thirds by Combine top speed. The fastest third ran 22.96
 
 ![Figure 2](../figures/fig2_progress_at_contact.png)
 
-| Per catch | Slowest third | Fastest third |
+| Average | Slowest third | Fastest third |
 |---|---|---|
 | Yards before contact | 2.92 | 3.11 |
 | Speed at contact (yd/s) | 5.0 | 4.8 |
 | **Yards after contact** | **3.22** | **2.53** |
 | **Gained 5+ yards after contact** | **20.6%** | **12.3%** |
-| Total yards after catch | 4.65 | 4.54 |
+| Total yards after catch, all catches | 4.65 | 4.54 |
+
+*The first four rows use contacted catches only. The last row also includes catches with no tagged contact, so the rows do not add up to it.*
 
 The two groups arrive at the hit in nearly the same way: similar yards gained, similar speed. Then they separate. The slower group gains 0.69 more yards after contact (95% interval 0.15 to 1.16) and breaks a five-yard gain 8 points more often (2 to 13).
 
