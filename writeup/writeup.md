@@ -38,7 +38,7 @@ Total yards after catch is almost equal. That is why this is easy to miss: the b
 
 ## Is it real?
 
-With 39 receivers, a pattern this strong can still be luck. We tried to break it five ways.
+With 39 receivers, a pattern this strong can still be luck. We tried to break it six ways.
 
 ![Figure 3](../figures/fig3_forest.png)
 
@@ -47,6 +47,7 @@ With 39 receivers, a pattern this strong can still be luck. We tried to break it
 3. **It is not the best of many tries.** We compared 7 Combine traits with 6 outcomes. We then shuffled Combine profiles between receivers of the same draft class 5,000 times and kept the strongest result of all 42 pairs each time. Chance matched ours in under 1% of shuffles (p = 0.009).
 4. **It does not depend on our choices.** We reran the test 288 ways, varying the outcome, sample, minimum catches, controls and speed measure. In 287, faster receivers did worse.
 5. **It forecasts players it has not seen.** We fitted the line on two draft classes and predicted the third. The ranking held in every class (ρ = 0.49, 0.66 and 0.54), and the average error fell 14% against guessing the mean.
+6. **It is a trait, though a noisy one.** We split each receiver's games into random halves 200 times. His two halves agree more than chance allows (reliability 0.51 on a scale from 0 to 1, interval 0.19 to 0.70; none of 500 shuffles of the catches reached it). One season says little about the next (ρ = 0.25, 28 pairs of seasons, p = 0.19). That is the case for a Combine prior: a single season of catches is too few to judge a receiver by.
 
 ![Figure 4](../figures/fig4_specification_curve.png)
 
@@ -56,11 +57,11 @@ The trait map shows how specific the effect is. Tracked speed relates to yards a
 
 ## What to do with it
 
-**Offensive coordinators: rethink the speed screen.** The cost is steepest on throws behind the line of scrimmage, at 0.95 yards per mph (0.43 to 1.50). Those plays are designed around beating the first tackler. Give them to the receiver who survives contact, even if he is slower. The cost is smallest when the receiver is coming back to the ball.
+**Offensive coordinators: do not pick the screen receiver on speed alone.** The cost after contact is steepest on throws behind the line of scrimmage, at 0.95 yards per mph (0.43 to 1.50). Faster receivers may win some of it back before contact (+0.47, -0.55 to 1.35). Counting every such catch, the net cost is 0.64 yards per mph against the league's expected yards after catch (0.07 to 1.24), but 0.28 against our own model, with an interval that includes zero (-0.68 to 1.46). We see no sign that speed pays off on these throws, but the size of the cost is unsettled. When two receivers are close, prefer the one who survives contact.
 
 **Defensive coordinators: match the tackle plan to the receiver.** The first hit costs the fastest third more of the play, so the priority is getting a body on him early. Against the slowest third, one catch in five gains five more yards after the first hit, so the second tackler has to keep coming.
 
-**Scouts: price speed and contact separately.** Do not credit a fast 40 with yards after the catch. Watch the college film for what happens after the first hit, because the clock will not show it and may point the wrong way.
+**Scouts: price speed and contact separately.** Do not credit a fast 40 with yards after the catch. The next section shows how to do it on draft day.
 
 **Weekly staff: start from the Combine.** Yards after contact is a noisy statistic. A receiver needs about 74 contacted catches before his own average deserves as much weight as the starting assumption, and the 2023 class has averaged only 41 in three seasons. The usual starting assumption is the league average. Starting from Combine speed gave a lower error at every point we checked, from zero to 20 catches seen.
 
@@ -69,6 +70,35 @@ The trait map shows how specific the effect is. Tracked speed relates to yards a
 Treat this last result as promising rather than settled. It rests on 24 receivers, and the interval for the improvement still includes zero (0.08 yards, -0.03 to 0.18).
 
 The starting value is simple: **expected yards after contact over expected = 15.72 - 0.70 × top speed in mph**. A 22 mph receiver starts at +0.3 yards per contacted catch, and a 23.5 mph receiver at -0.7.
+
+### A draft-day example: the 2025 class
+
+Suppose a scout had this in April 2025, with only the 2023 and 2024 classes to learn from. The line would read 15.32 - 0.68 × top speed. Here is every 2025 receiver with a tracked 40 and at least 8 contacted catches since.
+
+| Receiver | Pick | mph | Forecast | Actual | Contacted catches |
+|---|---|---|---|---|---|
+| Isaiah Bond | Undrafted | 24.2 | -1.13 | -3.10 | 10 |
+| Chimere Dike | 103 | 23.4 | -0.59 | -1.32 | 30 |
+| Jaylin Lane | 128 | 23.3 | -0.52 | -0.70 | 11 |
+| **Jaylin Noel** | **79** | **23.2** | **-0.46** | **-1.10** | **14** |
+| Elic Ayomanor | 136 | 22.8 | -0.22 | -0.71 | 23 |
+| Luther Burden | 39 | 22.8 | -0.21 | +0.41 | 36 |
+| Tez Johnson | 235 | 22.6 | -0.05 | -1.12 | 15 |
+| Jayden Higgins | 34 | 22.3 | +0.15 | -0.58 | 26 |
+| **Pat Bryant** | **74** | **21.8** | **+0.46** | **+0.37** | **22** |
+| Konata Mumpfield | 242 | 21.5 | +0.72 | -0.58 | 8 |
+
+*Yards after contact over expected, per contacted catch. Check 5 above uses only the six with 15 or more.*
+
+Bryant and Noel went five picks apart. On the stopwatch Noel wins easily, 4.39 to 4.61. The line says Bryant will gain more once hit, and so far he has: 3.5 yards after contact per catch against 1.8.
+
+A scout can use it in three steps:
+
+1. **Set the starting value** from tracked top speed.
+2. **Watch the college film only for contact:** does he keep his feet after the first hit? Move the value up or down.
+3. **Write the role.** If the film shows contact trouble too, do not draft him for plays that need a broken tackle.
+
+The order held up (ρ = 0.72, 10 receivers), but the misses matter. Burden beat his number, and Johnson and Mumpfield fell well short. The forecasts were also too kind (-0.19 on average, against -0.84 in games), so use them to rank receivers, not to promise yards. This is a replay, not a blind test: we found the pattern with all three classes in view.
 
 ### Receivers to watch
 
@@ -90,9 +120,12 @@ Tucker and Franklin are the interesting cases: both ran faster than 23 mph, yet 
 - **Cause.** Only receivers who earn catches appear here. A slower receiver who makes it in the NFL probably has something else going for him, and that alone can create part of this pattern. Use it to forecast, not to argue that slowing a player down would help.
 - **A pre-registered test.** We found the pattern by exploring. Before it, we screened position drills across all groups (993 tests) and found no more signal than chance once 40-yard speed and weight were known. The shuffle test covers the 42 pairs above, not that earlier screen. The 2026 season is the honest next test.
 - **Every measure equally.** On total yards after catch, scored with our own expectation model, the link is weaker (ρ = -0.27) and its interval includes zero. The signal is in the contact phase.
+- **The same strength later on.** The link is clear in rookie seasons (ρ = -0.50, 27 receivers) and weaker after that (ρ = -0.36, 24 receivers, interval includes zero).
 - **Tight ends.** They do not show it, but 12 players cannot settle the question.
 - **The tacklers.** First contact is tagged on about two thirds of catches, at the same rate for fast and slow receivers. Only the 510 prospects are tracked, so we cannot say how many defenders were near.
 
 ## Code
 
 The attached notebook rebuilds every result and figure above in about two minutes, except the earlier drill screen, whose code is in the project repository.
+
+*AI tools assisted with the code, analysis and writing of this project.*
